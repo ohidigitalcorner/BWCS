@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: brotherhood-warrior-cricket
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    disk:
+      name: bw-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: DATA_DIR
+        value: /app/data
+      - key: INVITE_CODE
+        value: BW-2026
+      - key: HIDE_DEMO_LOGIN
+        value: "true"
+      # Optional TURN server for 4G/5G WebRTC video calls & live broadcasts:
+      # - key: TURN_URL
+      #   value: turn:standard.relay.metered.ca:80
+      # - key: TURN_USERNAME
+      #   value: your-turn-username
+      # - key: TURN_CREDENTIAL
+      #   value: your-turn-credential

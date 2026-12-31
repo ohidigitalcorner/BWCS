@@ -1,0 +1,15 @@
+{
+  "name": "brotherhood-warrior-chat",
+  "version": "1.0.0",
+  "description": "Brotherhood Warrior Cricket Team - WhatsApp-style Team Messenger & Live Score Counter for PC and Android",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node tests/verify.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.1"
+  }
+}

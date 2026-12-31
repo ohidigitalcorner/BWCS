@@ -1,0 +1,13 @@
+{
+  "appId": "com.brotherhoodwarrior.cricket",
+  "appName": "Brotherhood Warrior",
+  "webDir": "public",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "backgroundColor": "#0b141a"
+  }
+}
